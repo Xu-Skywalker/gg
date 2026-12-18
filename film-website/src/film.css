@@ -15,6 +15,7 @@
 
 .film-header span:first-child,.film-kicker,.film-instructions h2,.film-instructions p,.preview-caption{display:none}
 
-.film-sticky::before{content:'';position:absolute;inset:0;background-image:url('/lettering.jpg');background-repeat:no-repeat;background-position:54% 48%;background-size:min(56vw,850px) auto;mix-blend-mode:multiply;opacity:.10;pointer-events:none;z-index:0}.film-sticky>*{position:relative;z-index:1}.film-sticky>.floating-lens{position:fixed;z-index:100}
+.film-sticky::before{content:'';position:absolute;inset:0;background-image:url('../public/lettering.jpg');background-repeat:no-repeat;background-position:54% 48%;background-size:min(56vw,850px) auto;mix-blend-mode:multiply;opacity:.10;pointer-events:none;z-index:0}.film-sticky>*{position:relative;z-index:1}.film-sticky>.floating-lens{position:fixed;z-index:100}
 
-.film-sticky::before{background-image:url('/lettering-transparent.png');mix-blend-mode:normal}
+.film-sticky::before{background-image:url('../public/lettering-transparent.png');mix-blend-mode:normal}
+
